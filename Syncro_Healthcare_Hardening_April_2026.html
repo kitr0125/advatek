@@ -400,7 +400,7 @@ table.data-table tbody tr:hover td { background: var(--bg); }
     </div>
     <div class="hero-stats">
       <div class="hero-stat">
-        <span class="hs-val">11</span>
+        <span class="hs-val">10</span>
         <span class="hs-lbl">Init Scripts</span>
       </div>
       <div class="hero-stat">
@@ -408,7 +408,7 @@ table.data-table tbody tr:hover td { background: var(--bg); }
         <span class="hs-lbl">Weekly Checks</span>
       </div>
       <div class="hero-stat">
-        <span class="hs-val">21</span>
+        <span class="hs-val">19</span>
         <span class="hs-lbl">Asset Fields</span>
       </div>
     </div>
@@ -431,7 +431,7 @@ table.data-table tbody tr:hover td { background: var(--bg); }
     <div class="kpi-grid">
       <div class="kpi green">
         <div class="kpi-icon">🔒</div>
-        <div class="kpi-val">11</div>
+        <div class="kpi-val">10</div>
         <div class="kpi-lbl">Init Scripts</div>
         <div class="kpi-sub">Run once at provisioning — idempotent, safe on existing machines</div>
       </div>
@@ -443,7 +443,7 @@ table.data-table tbody tr:hover td { background: var(--bg); }
       </div>
       <div class="kpi green">
         <div class="kpi-icon">📋</div>
-        <div class="kpi-val">21</div>
+        <div class="kpi-val">19</div>
         <div class="kpi-lbl">Asset Fields</div>
         <div class="kpi-sub">Syncro custom fields for compliance state visibility</div>
       </div>
@@ -451,7 +451,7 @@ table.data-table tbody tr:hover td { background: var(--bg); }
   </div>
 
   <!-- SCRIPT INVENTORY -->
-  <div class="section-label" style="margin-top: 48px;">Script Inventory <span class="chip">17 Total</span></div>
+  <div class="section-label" style="margin-top: 48px;">Script Inventory <span class="chip">16 Total</span></div>
   <div class="flat-card">
     <div class="tbl-wrap">
       <table class="data-table">
@@ -534,13 +534,6 @@ table.data-table tbody tr:hover td { background: var(--bg); }
             <td><span class="badge b-init">Init</span></td>
             <td>Verifies EPSecurityService/EPRedLine is running and registered in Windows Security Center. Creates a ticket if agent is not found or not running. Does not modify GravityZone configuration.</td>
             <td>Antivirus presence verification (&sect;164.312(a)(2)(iv))</td>
-          </tr>
-          <tr>
-            <td><strong>HC-INIT-011</strong></td>
-            <td>Compliance Evidence Report</td>
-            <td><span class="badge b-init">Init</span></td>
-            <td>Generates an HTML compliance evidence file matching the format requested by HIPAA clients (Yanuvia). Collects BitLocker status, Windows Update policy, AV registration, and screensaver policy. Saves to C:\ProgramData\Advatek\Evidence\{COMPUTERNAME}.html.</td>
-            <td>HIPAA audit documentation — client-requestable evidence</td>
           </tr>
           <tr>
             <td><strong>HC-WEEK-001</strong></td>
@@ -665,13 +658,6 @@ table.data-table tbody tr:hover td { background: var(--bg); }
             <div class="dark-item-sub">Confirms EPSecurityService/EPRedLine running, install path present, Security Center registration valid. Creates a ticket if anything is missing. Does not install or configure GravityZone — detection only.</div>
           </div>
         </div>
-        <div class="dark-item">
-          <div class="dark-item-icon">📄</div>
-          <div>
-            <div class="dark-item-title">HC-INIT-011 — Compliance Evidence Report</div>
-            <div class="dark-item-sub">Generates {COMPUTERNAME}.html to C:\ProgramData\Advatek\Evidence\ in the exact format requested by HIPAA clients. Covers BitLocker, Windows Update policy, AV status, screensaver policy. Retrieve via Syncro file manager.</div>
-          </div>
-        </div>
       </div>
     </div>
   </div>
@@ -732,7 +718,7 @@ table.data-table tbody tr:hover td { background: var(--bg); }
   </div>
 
   <!-- CUSTOM FIELDS -->
-  <div class="section-label">Required Syncro Asset Fields <span class="chip">21 Fields</span></div>
+  <div class="section-label">Required Syncro Asset Fields <span class="chip">19 Fields</span></div>
   <div style="padding: 14px 20px; background: var(--white); border: 1px solid var(--border); border-bottom: 0; font-size: 12px; color: var(--mid);">
     All fields are type <strong style="color:var(--dark)">Text / Multi-line text</strong>. Create these in Syncro under Settings &rarr; Asset Custom Fields before deploying the automation policy.
   </div>
@@ -750,8 +736,6 @@ table.data-table tbody tr:hover td { background: var(--bg); }
     <div class="field-card"><div class="field-name">PS Security Notes</div><div class="field-used">HC-INIT-009</div></div>
     <div class="field-card"><div class="field-name">GravityZone Status</div><div class="field-used">HC-INIT-010, HC-WEEK-004</div></div>
     <div class="field-card"><div class="field-name">GravityZone Notes</div><div class="field-used">HC-INIT-010, HC-WEEK-004</div></div>
-    <div class="field-card"><div class="field-name">Evidence Report Path</div><div class="field-used">HC-INIT-011</div></div>
-    <div class="field-card"><div class="field-name">Evidence Report Date</div><div class="field-used">HC-INIT-011</div></div>
     <div class="field-card"><div class="field-name">Admin Audit Status</div><div class="field-used">HC-WEEK-002</div></div>
     <div class="field-card"><div class="field-name">Admin Audit Notes</div><div class="field-used">HC-WEEK-002</div></div>
     <div class="field-card"><div class="field-name">Patch Compliance</div><div class="field-used">HC-WEEK-003</div></div>
@@ -783,7 +767,7 @@ table.data-table tbody tr:hover td { background: var(--bg); }
           <div class="deploy-item-num blue">2</div>
           <div class="deploy-item-content">
             <div class="deploy-item-title">HC-INIT-002 — Password &amp; Account Policy</div>
-            <div class="deploy-item-sub">Run before BitLocker — sets Windows Update registry keys captured in evidence report</div>
+            <div class="deploy-item-sub">Run before BitLocker — sets Windows Update registry keys</div>
           </div>
         </li>
         <li class="deploy-item">
@@ -836,15 +820,8 @@ table.data-table tbody tr:hover td { background: var(--bg); }
             <div class="deploy-item-title">HC-INIT-010 — GravityZone Verification</div>
           </div>
         </li>
-        <li class="deploy-item">
-          <div class="deploy-item-num blue">11</div>
-          <div class="deploy-item-content">
-            <div class="deploy-item-title">HC-INIT-011 — Compliance Evidence Report</div>
-            <div class="deploy-item-sub">Run last — captures the final configured state for the evidence file</div>
-          </div>
-        </li>
       </ul>
-      <div class="deploy-note">&#9888; Schedule a reboot after scripts 001–011 complete. Then run HC-WEEK-001 at next check-in to confirm BitLocker status post-reboot and escrow the final recovery key.</div>
+      <div class="deploy-note">&#9888; Schedule a reboot after scripts 001–010 complete. Then run HC-WEEK-001 at next check-in to confirm BitLocker status post-reboot and escrow the final recovery key.</div>
     </div>
     <div class="deploy-card">
       <div class="deploy-title">HC — Weekly Compliance Check (Every Monday 06:00)</div>
@@ -900,23 +877,18 @@ table.data-table tbody tr:hover td { background: var(--bg); }
       <div class="gap-rec">&rarr; The $MaxPwAgeDays parameter in HC-INIT-002 can be set to 30 if a specific client contract requires it.</div>
     </div>
     <div class="gap-card">
-      <div class="gap-title">Evidence Report — Manual Retrieval</div>
-      <div class="gap-desc">HC-INIT-011 saves the compliance HTML report to C:\ProgramData\Advatek\Evidence\ on the local machine. There is no automated push to OneDrive or a shared location. A technician must retrieve the file via Syncro file manager and place it in the correct client Evidence folder.</div>
-      <div class="gap-rec">&rarr; Future: Build a Syncro script that copies the file to a mapped network share or uses robocopy to sync to a designated path if a UNC is available on the workstation.</div>
-    </div>
-    <div class="gap-card">
       <div class="gap-title">Create-Syncro-Ticket — Verify Parameter Names</div>
       <div class="gap-desc">Multiple weekly scripts call Create-Syncro-Ticket for automated alerting. The exact parameter names (-Subject, -IssueType, -Status, -Body) should be verified against the installed Syncro module version in your environment before deploying at scale. Some versions may use different parameter names or require a CustomerID.</div>
       <div class="gap-rec">&rarr; Test HC-WEEK-002 on one machine first to confirm ticket creation works as expected before enabling all six weekly scripts.</div>
     </div>
     <div class="gap-card blue">
       <div class="gap-title">Existing Workstations — Safe to Re-Run</div>
-      <div class="gap-desc">All 11 INIT scripts are designed to be idempotent. They check before acting (BitLocker pre-checks encryption state, local admin skips if exists, registry keys are simply set/overwritten). Running the full INIT suite on an already-provisioned workstation will verify and enforce all settings without causing harm or resetting configurations.</div>
+      <div class="gap-desc">All 10 INIT scripts are designed to be idempotent. They check before acting (BitLocker pre-checks encryption state, local admin skips if exists, registry keys are simply set/overwritten). Running the full INIT suite on an already-provisioned workstation will verify and enforce all settings without causing harm or resetting configurations.</div>
       <div class="gap-rec">&rarr; Recommended: Run the full INIT suite on all existing Yanuvia and healthcare client workstations to bring them to baseline compliance.</div>
     </div>
     <div class="gap-card green">
       <div class="gap-title">BitLocker Key Escrow — Recovery</div>
-      <div class="gap-desc">Recovery keys are stored in the Syncro Bitlocker_Key_C asset field and refreshed on every HC-WEEK-001 run. If a key is ever needed during a recovery scenario, pull it from the Syncro asset record. HC-INIT-011 also includes the key in the compliance evidence HTML file generated at provisioning.</div>
+      <div class="gap-desc">Recovery keys are stored in the Syncro Bitlocker_Key_C asset field and refreshed on every HC-WEEK-001 run. If a key is ever needed during a recovery scenario, pull it from the Syncro asset record.</div>
       <div class="gap-rec">&rarr; Confirm key is present in Syncro after provisioning before closing the new workstation ticket.</div>
     </div>
   </div>
